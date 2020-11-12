@@ -13,8 +13,8 @@ Deze wiki beschrijft mijn proces tijdens de vakken Functional Programming en Fro
 [1.9 Data Visualiseren](1.9-Data-Visualiseren)
 
 ## Oefeningen & Onderzoek
-[2.1 Oefening: Data Opschonen](2.1-Oefening:-Data-Opschonen)  
-[2.2 Extra Onderzoek: Functional Programming](2.2-Extra-Onderzoek:-Functional-Programming)
+[2.1 Oefening: Data Opschonen](2.1-Oefening-Data-Opschonen)  
+[2.2 Extra Onderzoek: Functional Programming](2.2-Extra-Onderzoek-Functional-Programming)
 
 ## Extra
 [3.1 Logboek](3.1-Logboek/)
