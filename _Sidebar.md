@@ -8,6 +8,7 @@
 [1.7 Schetsen](1.7-Schetsen)  
 [1.8 Data Opvragen & Prepareren](1.8-Data-Opvragen-&-Prepareren)  
 [1.9 Data Visualiseren](1.9-Data-Visualiseren)
+[1.10 Eindresultaat](1.10-Eindresultaat)
 
 ## Oefeningen & Onderzoek
 [2.1 Oefening: Data Opschonen](2.1-Oefening-Data-Opschonen)  
